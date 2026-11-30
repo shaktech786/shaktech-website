@@ -79,6 +79,13 @@ const PricingPage = () => (
     <section className="py-12 sm:py-16 bg-gray-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <Engagements />
+        <p className="mt-8 text-center text-gray-300">
+          Not ready for a full build?{" "}
+          <Link href="/offers" className="text-indigo-400 underline hover:text-indigo-300">
+            See the five levels
+          </Link>
+          , from $5,000.
+        </p>
       </div>
     </section>
 
