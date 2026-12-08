@@ -1,8 +1,20 @@
 import { MetadataRoute } from 'next'
 import { siteUrl } from '@/lib/site'
 
-const paths = ['', '/services', '/portfolio', '/pricing', '/offers', '/about', '/contact', '/privacy', '/terms']
+// The date each page's content last changed. Update it with the page: a date
+// that moves on every deploy teaches Google to ignore lastmod.
+const pages = [
+  { path: '', lastModified: '2026-11-17' },
+  { path: '/services', lastModified: '2026-11-17' },
+  { path: '/portfolio', lastModified: '2026-11-17' },
+  { path: '/pricing', lastModified: '2026-11-29' },
+  { path: '/offers', lastModified: '2026-12-08' },
+  { path: '/about', lastModified: '2026-11-17' },
+  { path: '/contact', lastModified: '2026-11-15' },
+  { path: '/privacy', lastModified: '2026-11-12' },
+  { path: '/terms', lastModified: '2026-11-12' },
+]
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return paths.map((path) => ({ url: `${siteUrl}${path}` }))
+  return pages.map(({ path, lastModified }) => ({ url: `${siteUrl}${path}`, lastModified }))
 }

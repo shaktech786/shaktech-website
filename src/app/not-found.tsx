@@ -1,8 +1,13 @@
-'use client';
-
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { Home, Search, ArrowLeft, FileQuestion } from 'lucide-react';
+import GoBackLink from '@/components/go-back-link';
+import { Home, Search, FileQuestion } from 'lucide-react';
+
+export const metadata: Metadata = {
+  title: 'Page Not Found',
+  description: "That page doesn't exist or has moved.",
+};
 
 export default function NotFound() {
   return (
@@ -57,13 +62,7 @@ export default function NotFound() {
             asChild
             className="border-gray-700 hover:bg-gray-800"
           >
-            <Link href="/" onClick={(e) => {
-              e.preventDefault();
-              window.history.back();
-            }}>
-              <ArrowLeft className="w-5 h-5 mr-2" />
-              Go Back
-            </Link>
+            <GoBackLink />
           </Button>
         </div>
 
@@ -109,6 +108,12 @@ export default function NotFound() {
               className="text-gray-400 hover:text-indigo-400 transition-colors"
             >
               Pricing
+            </Link>
+            <Link
+              href="/offers"
+              className="text-gray-400 hover:text-indigo-400 transition-colors"
+            >
+              Five levels
             </Link>
 
           </div>

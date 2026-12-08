@@ -9,8 +9,8 @@ import { bookingUrl, siteUrl } from "@/lib/site"
 import Footer from "@/components/footer"
 
 export const metadata: Metadata = pageMetadata(
-  "Five Levels: From a Clickable Mockup in 24 Hours to an Enterprise Product",
-  "ShakTech Labs builds software in five levels: mockup, proof of concept, MVP, product and enterprise. Start at the level you need, with a set price and delivery time, and move up without a rewrite.",
+  "Software in Five Levels: Mockup to Enterprise",
+  "Five levels of software build: mockup, proof of concept, MVP, product and enterprise. Start where you are, at a set price and delivery time, with no rewrite.",
   "/offers"
 )
 

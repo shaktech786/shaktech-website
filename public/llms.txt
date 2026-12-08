@@ -1,0 +1,28 @@
+# ShakTech Labs
+
+> ShakTech Labs is a founder-led product engineering studio in Atlanta, GA. Shakeel Bhamani, a Staff Software Engineer with 10+ years of experience, builds new products, rescues struggling apps and automates busywork at a fixed scope and price.
+
+One engineer does the work end to end: design, build and running the product in production. Contact: hi@shak-tech.com, or book a call at https://calendly.com/shakeel-bhamani/catch-up.
+
+## Pages
+
+- [Home](https://shak-tech.com): What the studio does and who it is for
+- [Services](https://shak-tech.com/services): What the studio builds and the three ways to engage it
+- [Pricing](https://shak-tech.com/pricing): Product build from $25,000 (fixed scope, fixed price), studio retainer from $10,000 a month, or an equity and go-to-market partnership
+- [Five levels](https://shak-tech.com/offers): Mockup ($5,000, delivered in 24 hours), proof of concept ($10,000, delivered in 24 hours), MVP ($25,000, delivered in 4 weeks), product (from $50,000) and enterprise (scoped individually)
+- [Portfolio](https://shak-tech.com/portfolio): Every product the studio has built, with screenshots and links
+- [About](https://shak-tech.com/about): Shakeel Bhamani's background: Georgia Tech CS, seven years at Thoughtworks, TEDx speaker
+- [Contact](https://shak-tech.com/contact): Contact form and call booking
+
+## Products
+
+- [Prelive](https://prelive.ai): Streaming SaaS for Twitch, YouTube and Kick creators
+- [Alaap](https://shak-tech.com/portfolio#alaap): Searchable voice-note library for a music teacher (private client app)
+- [Tack](https://shak-tech.com/portfolio#tack): Project tracker that runs from the terminal
+- [VeryGoodMelon](https://verygoodmelon.fun): Twelve web games built to calm you down
+- [Arr Suite MCP Server](https://github.com/shaktech786/arr-suite-mcp-server): Open-source home media integration, on PyPI
+
+## Optional
+
+- [Privacy Policy](https://shak-tech.com/privacy)
+- [Terms of Service](https://shak-tech.com/terms)

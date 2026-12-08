@@ -33,11 +33,6 @@ export const metadata: Metadata = {
   description,
   authors: [{ name: "Shakeel Bhamani" }],
   creator: "Shakeel Bhamani",
-  icons: {
-    icon: "/shaktech-logo.png",
-    shortcut: "/shaktech-logo.png",
-    apple: "/shaktech-logo.png",
-  },
   openGraph: {
     title,
     description,

@@ -100,7 +100,7 @@ const HeroSection = () => (
             </div>
             <Image
               src={item.src}
-              alt=""
+              alt={item.alt}
               width={1280}
               height={720}
               priority={index === 0}

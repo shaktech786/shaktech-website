@@ -1,5 +1,6 @@
 import { Metadata } from "next"
 import { pageMetadata } from "@/lib/metadata"
+import StructuredData, { pageGraph } from "@/components/structured-data"
 
 export const metadata: Metadata = pageMetadata(
   "Contact: Book a Call or Send a Message",
@@ -8,5 +9,10 @@ export const metadata: Metadata = pageMetadata(
 )
 
 export default function ContactLayout({ children }: { children: React.ReactNode }) {
-  return children
+  return (
+    <>
+      <StructuredData data={pageGraph("Contact", "/contact")} />
+      {children}
+    </>
+  )
 }
