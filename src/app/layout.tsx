@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
 import "./globals.css";
 import Navigation from "@/components/navigation";
-import EventBanner from "@/components/event-banner";
 import StructuredData, { siteGraph } from "@/components/structured-data";
 import ClientWidgets from "@/components/client-widgets";
 import ErrorBoundary from "@/components/error-boundary";
@@ -69,7 +68,6 @@ export default function RootLayout({
         <Navigation />
         <ErrorBoundary>
           <div className="pt-16">
-            <EventBanner />
             {children}
           </div>
         </ErrorBoundary>

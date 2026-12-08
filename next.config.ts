@@ -39,6 +39,9 @@ const nextConfig: NextConfig = {
       { source: '/blog', destination: '/portfolio', permanent: true },
       { source: '/blog/:slug*', destination: '/portfolio', permanent: true },
       { source: '/resources', destination: '/portfolio', permanent: true },
+      // The IPN Momentum event page is retired; people still holding the link
+      // land on the current offers.
+      { source: '/momentum', destination: '/offers', permanent: true },
     ];
   },
 
