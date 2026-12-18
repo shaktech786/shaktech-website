@@ -22,7 +22,7 @@ export const engagements = [
   {
     id: "retainer",
     title: "Studio retainer",
-    price: "From $10,000 / month",
+    price: "From $15,000 / month",
     terms: "Month to month",
     description:
       "A standing share of the studio for teams that need continuous shipping: new features, stabilizing a codebase that has become hard to change, or running what is already live.",

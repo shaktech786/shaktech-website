@@ -8,7 +8,8 @@ One engineer does the work end to end: design, build and running the product in 
 
 - [Home](https://shak-tech.com): What the studio does and who it is for
 - [Services](https://shak-tech.com/services): What the studio builds and the three ways to engage it
-- [Pricing](https://shak-tech.com/pricing): Product build from $25,000 (fixed scope, fixed price), studio retainer from $10,000 a month, or an equity and go-to-market partnership
+- [Pricing](https://shak-tech.com/pricing): Product build from $25,000 (fixed scope, fixed price), studio retainer from $15,000 a month, or an equity and go-to-market partnership
+- [AI enablement](https://shak-tech.com/enablement): For engineering leaders: a half-day leader briefing ($7,500), a two-day team workshop ($25,000), a 6 to 8 week team pilot (from $60,000) and monthly advisory ($8,000)
 - [Five levels](https://shak-tech.com/offers): Mockup ($5,000, delivered in 24 hours), proof of concept ($10,000, delivered in 24 hours), MVP ($25,000, delivered in 4 weeks), product (from $50,000) and enterprise (scoped individually)
 - [Portfolio](https://shak-tech.com/portfolio): Every product the studio has built, with screenshots and links
 - [About](https://shak-tech.com/about): Shakeel Bhamani's background: Georgia Tech CS, seven years at Thoughtworks, TEDx speaker

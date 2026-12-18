@@ -163,6 +163,7 @@ const ContactPage = () => {
     { value: 'product-build', label: 'A new product build' },
     { value: 'rescue', label: 'Fixing or taking over an existing app' },
     { value: 'retainer', label: 'A studio retainer' },
+    { value: 'enablement', label: 'AI enablement for my engineering team' },
     { value: 'investing', label: 'Investing in the studio' },
     { value: 'partnership', label: 'Go-to-market or equity partnership' },
     { value: 'other', label: 'Something else' }

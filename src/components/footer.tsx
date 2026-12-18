@@ -23,6 +23,7 @@ const Footer = () => {
         { name: "Services", href: "/services" },
         { name: "Pricing", href: "/pricing" },
         { name: "Five levels", href: "/offers" },
+        { name: "AI enablement", href: "/enablement" },
         { name: "About", href: "/about" },
         { name: "Contact", href: "/contact" }
       ]

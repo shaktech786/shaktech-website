@@ -190,7 +190,7 @@ const OffersPage = () => (
             <h3 className="text-xl font-bold text-white">Already have an app?</h3>
             <p className="mt-4 text-gray-300 leading-relaxed">
               Fixing or taking over existing software, or an engineer on your team month to
-              month, is scoped individually. Retainers start at $10,000 a month.
+              month, is scoped individually. Retainers start at $15,000 a month.
             </p>
             <Link
               href="/pricing"

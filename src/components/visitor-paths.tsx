@@ -16,9 +16,18 @@ const paths = [
     audience: "Founders and companies",
     title: "Get a problem solved",
     description:
-      "Fixed-price product builds from $25,000, monthly retainers from $10,000, and equity hybrids for the right product.",
+      "Fixed-price product builds from $25,000, monthly retainers from $15,000, and equity hybrids for the right product.",
     href: "/services",
     cta: "See how it works",
+    external: false,
+  },
+  {
+    audience: "Engineering leaders",
+    title: "Bring AI to your team",
+    description:
+      "The process I use to ship at the pace of a team, taught to yours: a leader briefing, a two-day workshop or a pilot on your own backlog.",
+    href: "/enablement",
+    cta: "See AI enablement",
     external: false,
   },
   {
@@ -38,7 +47,7 @@ const VisitorPaths = () => (
       <h2 id="paths-heading" className="text-3xl sm:text-4xl font-bold text-white">
         Where to go from here
       </h2>
-      <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div className="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
         {paths.map((path) => (
           <Link
             key={path.title}

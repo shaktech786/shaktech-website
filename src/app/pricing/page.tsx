@@ -12,7 +12,7 @@ import StructuredData, { pageGraph } from "@/components/structured-data"
 
 export const metadata: Metadata = pageMetadata(
   "Pricing: Fixed-Price Software Builds from $25,000",
-  "Three ways to work with ShakTech Labs: a fixed-price product build from $25,000, a monthly studio retainer from $10,000, or an equity and go-to-market partnership.",
+  "Three ways to work with ShakTech Labs: a fixed-price product build from $25,000, a monthly studio retainer from $15,000, or an equity and go-to-market partnership.",
   "/pricing"
 )
 
@@ -45,7 +45,7 @@ const faqs = [
   {
     question: "Do you use AI tools?",
     answer:
-      "Yes, the way most engineering teams do now: as tools. They don't decide what gets built or what ships. I do, and every change goes through the same tests and review either way. You are paying for judgment and accountability, and those stay with me.",
+      "Yes, heavily. They are a large part of how one engineer ships at the pace of a team. AI agents write and check code inside a process I built for them: a written spec first, small changes, and type-check, lint, automated tests and review on every one. They don't decide what gets built or what ships. I do. You are paying for judgment and accountability, and those stay with me. I also teach this process to engineering teams, on the AI enablement page.",
   },
 ]
 
@@ -85,6 +85,13 @@ const PricingPage = () => (
             See the five levels
           </Link>
           , from $5,000.
+        </p>
+        <p className="mt-3 text-center text-gray-300">
+          Leading an engineering team?{" "}
+          <Link href="/enablement" className="text-indigo-400 underline hover:text-indigo-300">
+            See AI enablement
+          </Link>
+          , from $7,500.
         </p>
       </div>
     </section>

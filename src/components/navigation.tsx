@@ -26,6 +26,7 @@ const Navigation = () => {
   const navItems = [
     { name: "Portfolio", href: "/portfolio" },
     { name: "Services", href: "/services" },
+    { name: "AI Enablement", href: "/enablement" },
     { name: "Pricing", href: "/pricing" },
     { name: "About", href: "/about" },
     { name: "Contact", href: "/contact" },

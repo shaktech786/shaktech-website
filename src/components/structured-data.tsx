@@ -68,7 +68,8 @@ export const siteGraph = {
         "Custom Software Development",
         "Web Application Development",
         "Legacy Application Modernization",
-        "Internal Tools and Workflow Automation"
+        "Internal Tools and Workflow Automation",
+        "AI Enablement for Software Engineering Teams"
       ],
       "contactPoint": [{
         "@type": "ContactPoint",
