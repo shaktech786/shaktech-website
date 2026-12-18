@@ -5,7 +5,6 @@ import Navigation from "@/components/navigation";
 import StructuredData, { siteGraph } from "@/components/structured-data";
 import ClientWidgets from "@/components/client-widgets";
 import ErrorBoundary from "@/components/error-boundary";
-import WebVitals from "@/components/web-vitals";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -51,9 +50,6 @@ export const metadata: Metadata = {
   },
 };
 
-// Re-render hourly so the event banner takes itself down when it expires.
-export const revalidate = 3600;
-
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -72,7 +68,6 @@ export default function RootLayout({
           </div>
         </ErrorBoundary>
         <ClientWidgets />
-        <WebVitals />
       </body>
     </html>
   );

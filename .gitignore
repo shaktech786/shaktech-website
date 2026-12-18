@@ -44,3 +44,7 @@ next-env.d.ts
 
 # Claude local settings
 .claude/
+
+# script output
+/logs
+/scraped-data

@@ -94,9 +94,7 @@ export interface RateLimitConfig {
 export const RATE_LIMITS: Record<string, RateLimitConfig> = {
   // API routes
   '/api/contact': { requests: 3, window: 60000 }, // 3 per minute
-  '/api/chat': { requests: 10, window: 60000 }, // 10 per minute
   '/api/error': { requests: 20, window: 60000 }, // 20 per minute
-  '/api/vitals': { requests: 100, window: 60000 }, // 100 per minute
   
   // Default fallbacks
   default: { requests: 60, window: 60000 }, // 60 per minute

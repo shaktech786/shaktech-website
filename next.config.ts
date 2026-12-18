@@ -6,18 +6,6 @@ const nextConfig: NextConfig = {
     deviceSizes: [640, 768, 1024, 1280, 1536],
     imageSizes: [16, 32, 48, 64, 96, 128, 256],
     minimumCacheTTL: 60 * 60 * 24 * 365, // 1 year
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: '**',
-      },
-    ],
-  },
-
-  // Performance optimizations
-  experimental: {
-    // optimizeCss: true, // Disabled to fix build issues
-    // optimizePackageImports: ['lucide-react', '@radix-ui/react-icons'],
   },
 
   // Production optimizations

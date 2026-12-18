@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { withRateLimit } from '@/lib/rate-limiter'
 
 interface ErrorReport {
   error: string
@@ -11,6 +12,10 @@ interface ErrorReport {
 }
 
 export async function POST(request: NextRequest) {
+  return withRateLimit(request, () => handleErrorReport(request))
+}
+
+async function handleErrorReport(request: NextRequest) {
   try {
     const errorReport: ErrorReport = await request.json()
 
