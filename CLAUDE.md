@@ -14,7 +14,7 @@ npm run screenshot <url> <output-name>
 npm run portfolio:screenshots
 
 # Direct execution
-node /Users/shakeelbhamani/projects/personal/shaktech-website/scripts/capture-screenshot.js <url> <name>
+node scripts/capture-screenshot.js <url> <name>
 ```
 
 **Examples:**

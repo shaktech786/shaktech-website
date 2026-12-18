@@ -60,12 +60,12 @@ const Navigation = () => {
             />
             <div aria-hidden="true">
               <span className="text-xl font-bold text-gradient-primary">ShakTech Labs</span>
-              <div className="hidden sm:block text-xs text-gray-400 -mt-1">Product engineering studio</div>
+              <div className="hidden sm:block text-xs text-gray-400 -mt-1 whitespace-nowrap">Product engineering studio</div>
             </div>
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center space-x-6 xl:space-x-8">
+          <div className="hidden lg:flex items-center space-x-2 xl:space-x-8 whitespace-nowrap">
             {navItems.map((item) => (
               <Link
                 key={item.name}

@@ -122,7 +122,7 @@ const AboutPage = () => {
       category: "Delivery",
       icon: <CheckCircle className="w-5 h-5" />,
       color: "text-purple-400",
-      skills: ["Product Scoping", "System Design", "Legacy Modernization", "Integrations & APIs", "Test-Driven Development", "CI/CD"]
+      skills: ["Product Scoping", "System Design", "Legacy Modernization", "Integrations & APIs", "Test-Driven Development", "CI/CD", "AI-Assisted Development"]
     },
     {
       category: "Leadership",

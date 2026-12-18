@@ -10,10 +10,10 @@ const pages = [
   { path: '/pricing', lastModified: '2026-12-18' },
   { path: '/offers', lastModified: '2026-12-18' },
   { path: '/enablement', lastModified: '2026-12-18' },
-  { path: '/about', lastModified: '2026-11-17' },
-  { path: '/contact', lastModified: '2026-11-15' },
+  { path: '/about', lastModified: '2026-12-18' },
+  { path: '/contact', lastModified: '2026-12-18' },
   { path: '/privacy', lastModified: '2026-11-12' },
-  { path: '/terms', lastModified: '2026-11-12' },
+  { path: '/terms', lastModified: '2026-12-18' },
 ]
 
 export default function sitemap(): MetadataRoute.Sitemap {

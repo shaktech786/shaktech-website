@@ -39,6 +39,8 @@ Portfolio content lives in `src/lib/projects.ts` and is shared by the homepage a
 - **Portfolio** - Every product, with screenshots and links
 - **Services** - What the studio builds and how to engage it
 - **Pricing** - Engagement models and common questions
+- **Five levels** (`/offers`) - Set-price builds from mockup to enterprise
+- **AI enablement** (`/enablement`) - Briefings, workshops and pilots for engineering teams
 - **About** - Shakeel Bhamani's background
 - **Contact** - Contact form (delivered over Gmail SMTP)
 

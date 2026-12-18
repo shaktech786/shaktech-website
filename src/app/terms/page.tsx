@@ -11,7 +11,7 @@ export const metadata: Metadata = pageMetadata(
 )
 
 const TermsPage = () => {
-  const lastUpdated = "November 12, 2026"
+  const lastUpdated = "December 18, 2026"
 
   return (
     <main className="min-h-screen bg-gray-900">
@@ -71,6 +71,7 @@ const TermsPage = () => {
               <ul className="list-disc list-inside text-gray-300 space-y-2 ml-4 mb-4">
                 <li>Fixed-scope product builds</li>
                 <li>Ongoing development and operations retainers</li>
+                <li>AI enablement briefings, workshops, pilots and advisory for engineering teams</li>
               </ul>
               <p className="text-gray-300 leading-relaxed">
                 The specific scope, deliverables, and terms for each engagement will be defined in a separate Statement of Work (SOW) 

@@ -123,6 +123,22 @@ const ServicesPage = () => (
           Every engagement starts with a free 30-minute call and a written scope.
         </p>
         <Engagements />
+        <div className="mt-6 flex flex-col gap-4 rounded-xl border border-indigo-600 bg-indigo-950/40 p-6 sm:p-8 md:flex-row md:items-center md:justify-between">
+          <div>
+            <h3 className="text-xl font-bold text-white">Want your own team working this way?</h3>
+            <p className="mt-2 max-w-2xl text-gray-200 leading-relaxed">
+              I teach engineering leaders and their teams the process behind the studio: a leader
+              briefing, a two-day workshop or a pilot on your own backlog.
+            </p>
+          </div>
+          <Link
+            href="/enablement"
+            className="inline-flex shrink-0 items-center py-2 font-medium text-indigo-300 hover:text-indigo-200"
+          >
+            See AI enablement
+            <ArrowRight className="w-4 h-4 ml-2" aria-hidden="true" />
+          </Link>
+        </div>
       </div>
     </section>
 

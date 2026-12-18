@@ -35,6 +35,7 @@ export const siteGraph = {
         "Software Architecture",
         "Legacy System Modernization",
         "Full-Stack Software Development",
+        "AI-Assisted Software Development",
         "TypeScript",
         "React",
         "Next.js",
