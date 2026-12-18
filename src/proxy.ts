@@ -11,7 +11,7 @@ const botPatterns = [
   'postman', 'insomnia', 'httpie', 'java', 'php', 'ruby', 'go-http-client',
 ]
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const userAgent = (request.headers.get('user-agent') || '').toLowerCase()
   if (botPatterns.some((pattern) => userAgent.includes(pattern))) {
     return new NextResponse('Forbidden', { status: 403 })

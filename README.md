@@ -1,10 +1,10 @@
 # ShakTech Labs Website
 
-The website for ShakTech Labs, a one-person software studio. Built with Next.js 15, TypeScript and Tailwind CSS, deployed on Vercel at https://shak-tech.com.
+The website for ShakTech Labs, a one-person software studio. Built with Next.js 16, TypeScript and Tailwind CSS, deployed on Vercel at https://shak-tech.com.
 
 ## Getting Started
 
-Requires Node.js 18.17 or later.
+Requires Node.js 20.9 or later.
 
 ```bash
 npm install
