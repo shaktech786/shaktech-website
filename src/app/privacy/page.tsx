@@ -11,7 +11,7 @@ export const metadata: Metadata = pageMetadata(
 )
 
 const PrivacyPage = () => {
-  const lastUpdated = "November 12, 2026"
+  const lastUpdated = "December 20, 2026"
 
   return (
     <main className="min-h-screen bg-gray-900">
@@ -66,33 +66,39 @@ const PrivacyPage = () => {
               
               <h3 className="text-xl font-semibold text-white mb-3">1.1 Information You Provide</h3>
               <p className="text-gray-300 leading-relaxed mb-4">
-                We collect information you provide directly to us, including:
+                The contact form asks for the following. Only your name, email address and message are required:
               </p>
-              <ul className="list-disc list-inside text-gray-300 space-y-2 ml-4 mb-6">
-                <li>Name and contact information (email, phone number)</li>
-                <li>Company name and job title</li>
-                <li>Project requirements and business information</li>
-                <li>Payment and billing information (processed securely through third-party providers)</li>
-                <li>Communications and correspondence with us</li>
-                <li>Any other information you choose to provide</li>
+              <ul className="list-disc list-inside text-gray-300 space-y-2 ml-4 mb-4">
+                <li>Name and email address</li>
+                <li>Company or organization</li>
+                <li>What you are interested in, your budget range and your timeline</li>
+                <li>Your message, and anything you choose to put in it</li>
               </ul>
+              <p className="text-gray-300 leading-relaxed mb-6">
+                If you email us or book a call, we also receive whatever you send or enter there. This website does not
+                take payments. If you become a client, the details needed to invoice you are collected under your
+                service agreement, not through this site.
+              </p>
 
               <h3 className="text-xl font-semibold text-white mb-3">1.2 Information Collected Automatically</h3>
               <p className="text-gray-300 leading-relaxed mb-4">
-                When you visit our website, we automatically collect certain information:
+                This website has no analytics and no advertising trackers. Two things are recorded automatically:
               </p>
               <ul className="list-disc list-inside text-gray-300 space-y-2 ml-4 mb-6">
-                <li>IP address and device information</li>
-                <li>Browser type and operating system</li>
-                <li>Pages visited and time spent on pages</li>
-                <li>Referring website addresses</li>
-                <li>Date and time of visits</li>
+                <li>
+                  Server logs kept by our hosting provider, which include your IP address, browser type, the page
+                  requested and the time of the request
+                </li>
+                <li>
+                  If a page fails to load properly, an error report containing the error, the page address and your
+                  browser type
+                </li>
               </ul>
 
               <h3 className="text-xl font-semibold text-white mb-3">1.3 Cookies and Tracking Technologies</h3>
               <p className="text-gray-300 leading-relaxed">
-                We use cookies and similar tracking technologies to enhance your experience. You can control cookies through 
-                your browser settings, but disabling them may limit website functionality.
+                This website does not set cookies and does not use tracking technologies. Services we link to, such as
+                the call booking page, are run by other companies and may set their own.
               </p>
             </div>
 
@@ -106,13 +112,9 @@ const PrivacyPage = () => {
                 We use the information we collect to:
               </p>
               <ul className="list-disc list-inside text-gray-300 space-y-2 ml-4">
-                <li>Provide, maintain, and improve our services</li>
-                <li>Process transactions and send related information</li>
-                <li>Respond to comments, questions, and provide customer service</li>
-                <li>Send technical notices, updates, and security alerts</li>
-                <li>Communicate about services, offers, and events (with your consent)</li>
-                <li>Monitor and analyze usage patterns and trends</li>
-                <li>Detect, prevent, and address technical issues and fraud</li>
+                <li>Reply to your message and discuss the work you asked about</li>
+                <li>Scope, deliver and support the services you engage us for</li>
+                <li>Keep the website running, including limiting abusive traffic and fixing errors</li>
                 <li>Comply with legal obligations and enforce our terms</li>
                 <li>Protect the rights, property, and safety of ShakTech and others</li>
               </ul>
@@ -130,8 +132,9 @@ const PrivacyPage = () => {
               
               <h3 className="text-xl font-semibold text-white mb-3">3.1 Service Providers</h3>
               <p className="text-gray-300 leading-relaxed mb-4">
-                We may share information with third-party vendors who perform services on our behalf, such as payment processing, 
-                email delivery and hosting. Contact form messages are delivered by email through Google, and the site is hosted on Vercel.
+                We share information with the vendors that run this website for us. Contact form messages are delivered
+                by email through Google, the site is hosted on Vercel, and calls are booked through Calendly. Each
+                handles the information under its own privacy policy.
               </p>
 
               <h3 className="text-xl font-semibold text-white mb-3">3.2 Legal Requirements</h3>
@@ -158,15 +161,12 @@ const PrivacyPage = () => {
                 4. Data Security
               </h2>
               <p className="text-gray-300 leading-relaxed mb-4">
-                We implement appropriate technical and organizational security measures to protect your personal information against 
-                unauthorized access, alteration, disclosure, or destruction. These measures include:
+                We keep the amount of personal information this website handles small, and protect what it does handle:
               </p>
               <ul className="list-disc list-inside text-gray-300 space-y-2 ml-4 mb-4">
-                <li>Encryption of data in transit and at rest</li>
-                <li>Regular security assessments and updates</li>
-                <li>Access controls and authentication requirements</li>
-                <li>Limiting access to the people who need it</li>
-                <li>Secure development practices</li>
+                <li>The website is served over an encrypted connection (HTTPS)</li>
+                <li>The website has no user accounts and no database of visitor information</li>
+                <li>Contact form messages go straight to our mailbox and are not stored on the website</li>
               </ul>
               <p className="text-gray-300 leading-relaxed">
                 However, no method of transmission over the Internet or electronic storage is 100% secure. While we strive to 
@@ -180,9 +180,9 @@ const PrivacyPage = () => {
                 5. Data Retention
               </h2>
               <p className="text-gray-300 leading-relaxed">
-                We retain personal information for as long as necessary to fulfill the purposes outlined in this Privacy Policy, 
-                unless a longer retention period is required by law. When we no longer need personal information, we securely 
-                delete or anonymize it.
+                We keep messages you send us for as long as necessary to fulfill the purposes outlined in this Privacy Policy,
+                unless a longer retention period is required by law. Server logs are kept by our hosting provider for the
+                period it sets. You can ask us to delete your messages at any time using the contact details below.
               </p>
             </div>
 
@@ -302,7 +302,8 @@ const PrivacyPage = () => {
               </h2>
               <p className="text-gray-300 leading-relaxed">
                 Some browsers have a &ldquo;Do Not Track&rdquo; feature that lets you tell websites you do not want your online activities 
-                tracked. We currently do not respond to browser Do Not Track signals.
+                tracked. This website does not track your activity across sites, so it behaves the same whether or not
+                the signal is set.
               </p>
             </div>
 

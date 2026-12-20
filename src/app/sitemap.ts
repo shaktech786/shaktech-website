@@ -12,7 +12,7 @@ const pages = [
   { path: '/enablement', lastModified: '2026-12-18' },
   { path: '/about', lastModified: '2026-12-18' },
   { path: '/contact', lastModified: '2026-12-18' },
-  { path: '/privacy', lastModified: '2026-11-12' },
+  { path: '/privacy', lastModified: '2026-12-20' },
   { path: '/terms', lastModified: '2026-12-18' },
 ]
 
