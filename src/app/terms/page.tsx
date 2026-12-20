@@ -6,12 +6,12 @@ import { Shield, AlertCircle, Scale, FileText } from "lucide-react"
 
 export const metadata: Metadata = pageMetadata(
   "Terms of Service",
-  "Terms and conditions for using the ShakTech Labs website and services.",
+  "Terms and conditions for using the ShakTech Labs LLC website and services.",
   "/terms"
 )
 
 const TermsPage = () => {
-  const lastUpdated = "December 18, 2026"
+  const lastUpdated = "December 20, 2026"
 
   return (
     <main className="min-h-screen bg-gray-900">
@@ -51,7 +51,7 @@ const TermsPage = () => {
                 1. Agreement to Terms
               </h2>
               <p className="text-gray-300 leading-relaxed mb-4">
-                By accessing or using ShakTech Labs&apos; services (&ldquo;Services&rdquo;), you agree to be bound by these Terms of Service (&ldquo;Terms&rdquo;). 
+                By accessing or using the services (&ldquo;Services&rdquo;) of ShakTech Labs LLC (&ldquo;ShakTech,&rdquo; &ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;), you agree to be bound by these Terms of Service (&ldquo;Terms&rdquo;). 
                 If you disagree with any part of these terms, you do not have permission to access our Services.
               </p>
               <p className="text-gray-300 leading-relaxed">
@@ -66,7 +66,7 @@ const TermsPage = () => {
                 2. Description of Services
               </h2>
               <p className="text-gray-300 leading-relaxed mb-4">
-                ShakTech Labs provides software design, development and operations services. Our services include:
+                ShakTech provides software design, development and operations services. Our services include:
               </p>
               <ul className="list-disc list-inside text-gray-300 space-y-2 ml-4 mb-4">
                 <li>Fixed-scope product builds</li>
@@ -234,7 +234,7 @@ const TermsPage = () => {
                 For questions about these Terms of Service, please contact us at:
               </p>
               <div className="mt-4 text-gray-300">
-                <p>ShakTech</p>
+                <p>ShakTech Labs LLC</p>
                 <p>Email: hi@shak-tech.com</p>
                 <p>Atlanta, Georgia, United States</p>
               </div>

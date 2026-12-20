@@ -6,7 +6,7 @@ import { Shield, Lock, Eye, Database, Globe, UserCheck, AlertCircle } from "luci
 
 export const metadata: Metadata = pageMetadata(
   "Privacy Policy",
-  "How ShakTech collects, uses, and protects your personal information.",
+  "How ShakTech Labs LLC collects, uses, and protects your personal information.",
   "/privacy"
 )
 
@@ -51,7 +51,7 @@ const PrivacyPage = () => {
                 Introduction
               </h2>
               <p className="text-gray-300 leading-relaxed">
-                ShakTech (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) is committed to protecting your privacy. This Privacy Policy explains how we 
+                ShakTech Labs LLC (&ldquo;ShakTech,&rdquo; &ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) is committed to protecting your privacy. This Privacy Policy explains how we 
                 collect, use, disclose, and safeguard your information when you use our website and services. Please read this 
                 privacy policy carefully. If you do not agree with the terms of this privacy policy, please do not access our services.
               </p>
@@ -317,7 +317,7 @@ const PrivacyPage = () => {
                 If you have questions, comments, or concerns about this Privacy Policy or our privacy practices, please contact us at:
               </p>
               <div className="text-gray-300 space-y-2">
-                <p><strong>ShakTech</strong></p>
+                <p><strong>ShakTech Labs LLC</strong></p>
                 <p>Email: hi@shak-tech.com</p>
                 <p>Atlanta, Georgia, United States</p>
               </div>
