@@ -188,9 +188,8 @@ const EnablementPage = () => (
           <span className="block text-indigo-400">taught by someone who ships with it</span>
         </h1>
         <p className="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto">
-          Most teams have the tools and little to show for them. I teach engineering leaders and
-          their teams the process that makes AI agents produce software you can trust. It is the
-          same process ShakTech Labs runs on.
+          AI agents can ship software you can trust. I teach engineering leaders and their teams
+          the process that makes it happen. It is the same process ShakTech Labs runs on.
         </p>
       </div>
     </section>
