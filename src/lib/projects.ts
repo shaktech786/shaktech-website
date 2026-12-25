@@ -20,8 +20,8 @@ export interface Project {
 export const studioStats = [
   { value: "12+", label: "products built solo" },
   { value: "4,000+", label: "commits across them" },
-  { value: "1", label: "engineer, no team" },
-  { value: "$0", label: "outside funding" },
+  { value: "1", label: "engineer, end to end" },
+  { value: "100%", label: "self-funded" },
 ]
 
 export const leadProjects: Project[] = [
@@ -67,8 +67,8 @@ export const leadProjects: Project[] = [
     tagline: "Twelve web games built to calm you down",
     category: "Games",
     description:
-      "A collection of twelve original browser games about slowing down and thinking clearly: ethical dilemmas, a patience game, breathing exercises, and voiced conversations and debates with historical thinkers. No ads, and no account needed to play.",
-    facts: ["12 original games", "No ads, no sign-up to play", "Open source"],
+      "A collection of twelve original browser games about slowing down and thinking clearly: ethical dilemmas, a patience game, breathing exercises, and voiced conversations and debates with historical thinkers. Ad-free, and you can play straight away.",
+    facts: ["12 original games", "Ad-free, play instantly", "Open source"],
     techStack: ["Next.js 16", "TypeScript", "Supabase", "Google Gemini", "ElevenLabs"],
     visual: { type: "image", src: "/portfolio-screenshots/verygoodmelon-2026.webp" },
     liveUrl: "https://verygoodmelon.fun",
@@ -110,7 +110,7 @@ export const moreProjects: Project[] = [
     tagline: "Helps solo musicians finish their tracks",
     category: "Creative tool",
     description:
-      "A production companion for solo musicians who start more tracks than they finish. Hum, tap or describe an idea, and it helps with arrangement, chords and what to work on next, remembering where each session left off.",
+      "A production companion for solo musicians with more ideas than finished tracks. Hum, tap or describe an idea, and it helps with arrangement, chords and what to work on next, remembering where each session left off.",
     facts: ["Open source"],
     techStack: ["Next.js 16", "Supabase", "Tailwind CSS 4"],
     visual: { type: "image", src: "/portfolio-screenshots/unbottle-viewport.webp" },

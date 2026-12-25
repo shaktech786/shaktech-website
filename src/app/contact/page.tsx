@@ -161,7 +161,7 @@ const ContactPage = () => {
 
   const services = [
     { value: 'product-build', label: 'A new product build' },
-    { value: 'rescue', label: 'Fixing or taking over an existing app' },
+    { value: 'rescue', label: 'Improving or taking over an existing app' },
     { value: 'retainer', label: 'A studio retainer' },
     { value: 'enablement', label: 'AI enablement for my engineering team' },
     { value: 'investing', label: 'Investing in the studio' },
@@ -213,7 +213,7 @@ const ContactPage = () => {
             Get in touch
           </h1>
           <p className="text-lg sm:text-xl text-gray-300">
-            Have a problem to solve, an app that needs rescuing, or an interest in investing?
+            Have a problem to solve, an app to improve, or an interest in investing?
             Write a few lines, email{' '}
             <a href="mailto:hi@shak-tech.com" className="text-indigo-400 underline hover:text-indigo-300">hi@shak-tech.com</a>,
             or book a call. I reply within one business day.

@@ -65,7 +65,7 @@ const PortfolioPage = () => (
         </h1>
         <p className="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto">
           I&apos;m Shakeel Bhamani. Each product here started with a real problem, and I designed,
-          built and run every one of them myself. No co-founders, no contractors, no outside funding.
+          built and run every one of them myself. Solo and self-funded, start to finish.
         </p>
 
         <dl className="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-3">

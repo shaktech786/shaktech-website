@@ -25,7 +25,7 @@ const faqs = [
   {
     question: "How can one person deliver a whole product?",
     answer:
-      "Ten years of doing exactly this, and a process built to avoid rework: a written scope up front, small changes, automated tests on everything, and no handoffs between people. The portfolio is the proof: every product on it was built by one person.",
+      "Ten years of doing exactly this, and a process built to get it right the first time: a written scope up front, small changes, automated tests on everything, and one person carrying it from start to finish. The portfolio is the proof: every product on it was built by one person.",
   },
   {
     question: "What does a build include?",
@@ -45,7 +45,7 @@ const faqs = [
   {
     question: "Do you use AI tools?",
     answer:
-      "Yes, heavily. They are a large part of how one engineer ships at the pace of a team. AI agents write and check code inside a process I built for them: a written spec first, small changes, and type-check, lint, automated tests and review on every one. They don't decide what gets built or what ships. I do. You are paying for judgment and accountability, and those stay with me. I also teach this process to engineering teams, on the AI enablement page.",
+      "Yes, heavily. They are a large part of how one engineer ships at the pace of a team. AI agents write and check code inside a process I built for them: a written spec first, small changes, and type-check, lint, automated tests and review on every one. I decide what gets built and what ships. You are paying for judgment and accountability, and those stay with me. I also teach this process to engineering teams, on the AI enablement page.",
   },
 ]
 
@@ -80,7 +80,7 @@ const PricingPage = () => (
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <Engagements />
         <p className="mt-8 text-center text-gray-300">
-          Not ready for a full build?{" "}
+          Want to start smaller?{" "}
           <Link href="/offers" className="text-indigo-400 underline hover:text-indigo-300">
             See the five levels
           </Link>

@@ -84,7 +84,7 @@ const AboutPage = () => {
   const coreValues = [
     {
       title: "Start with the person",
-      description: "Alaap exists because one music teacher could not find his own recordings. I build for a specific person with a specific problem.",
+      description: "Alaap exists because one music teacher wanted to find any of his recordings in seconds. I build for a specific person with a specific problem.",
       icon: <Heart className="w-8 h-8" />,
       color: "from-indigo-600 to-indigo-500"
     },
@@ -96,7 +96,7 @@ const AboutPage = () => {
     },
     {
       title: "Discipline at speed",
-      description: "Moving fast only helps if nothing breaks. Test-driven development, continuous integration and review on every change, the same as on any enterprise team.",
+      description: "Moving fast pays off when everything keeps working. Test-driven development, continuous integration and review on every change, the same as on any enterprise team.",
       icon: <CheckCircle className="w-8 h-8" />,
       color: "from-indigo-600 to-indigo-500"
     }

@@ -18,15 +18,15 @@ const offers = [
   {
     id: "briefing",
     name: "Leader briefing",
-    problem: "“My leaders keep hearing about AI and can't tell what is real.”",
+    problem: "“My leaders want to see what AI can really do.”",
     price: "$7,500",
     amount: 7500,
     terms: "Half a day, up to 12 leaders",
     description:
       "A working session for your engineering leaders. I build and ship a real change with AI agents in front of them, then we work through what it means for your teams.",
     includes: [
-      "A live build from spec to shipped change, not slides",
-      "What the tools do well and where they fail",
+      "A live build from spec to shipped change",
+      "What the tools do best and where your engineers stay in charge",
       "Straight answers on security, cost and code quality",
       "A one-page summary of where your teams could start",
     ],
@@ -35,12 +35,12 @@ const offers = [
   {
     id: "workshop",
     name: "Team workshop",
-    problem: "“We bought the licences and nothing changed.”",
+    problem: "“We have the licences and want results from them.”",
     price: "$25,000",
     amount: 25000,
     terms: "Two days, one team",
     description:
-      "Two days with one engineering team, working in their own codebase instead of a toy example.",
+      "Two days with one engineering team, working in their own codebase on real work.",
     includes: [
       "Day one: the process, practised on your code",
       "Day two: your team ships real backlog items with it",
@@ -52,11 +52,11 @@ const offers = [
   {
     id: "pilot",
     name: "Team pilot",
-    problem: "“We need proof on our own code before we roll it out.”",
+    problem: "“We want proof on our own code before we roll it out.”",
     price: "From $60,000",
     terms: "6 to 8 weeks, one team",
     description:
-      "I work alongside one team on their real backlog until the process runs without me.",
+      "I work alongside one team on their real backlog until the team runs the process on its own.",
     includes: [
       "A baseline measured in week one, and the same measures at the end",
       "Agent instructions, quality gates and automated review built into your pipeline",
@@ -92,12 +92,12 @@ const principles = [
   {
     title: "Small changes",
     description:
-      "Work is cut into changes small enough to review properly, so a mistake is cheap to catch and cheap to undo.",
+      "Work is cut into changes small enough to review properly, so every change is easy to check and easy to undo.",
   },
   {
     title: "Checks on everything",
     description:
-      "Type-check, lint and automated tests run on every change an agent writes. A change that fails a check does not ship.",
+      "Type-check, lint and automated tests run on every change an agent writes. Only changes that pass every check ship.",
   },
   {
     title: "People decide",
@@ -141,7 +141,7 @@ const faqs = [
   {
     question: "Do you need access to our code?",
     answer:
-      "Not for the briefing. The workshop and the pilot happen in your repositories, on your accounts, under your NDA and your access rules.",
+      "Only for the workshop and the pilot, which happen in your repositories, on your accounts, under your NDA and your access rules.",
   },
   {
     question: "How will we know it worked?",
@@ -289,7 +289,7 @@ const EnablementPage = () => (
 
     <section className="py-16 sm:py-20 bg-gray-900">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">Not sure where to start?</h2>
+        <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">Want help choosing where to start?</h2>
         <p className="text-lg text-gray-300 mb-8">
           Send a few lines about your team, or book a call. I reply within one business day.
         </p>

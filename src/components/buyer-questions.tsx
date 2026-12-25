@@ -4,7 +4,7 @@ export const buyerQuestions = [
   {
     question: "What if I'm not sure exactly what I need?",
     answer:
-      "That is what the first call is for. Most people come with a problem, not a spec. I will help you work out what to build first, and sometimes the right answer is smaller than you expected.",
+      "That is what the first call is for. Most people come with a goal and we work out the spec together. I will help you decide what to build first, and often the right first step is smaller than you expected.",
   },
   {
     question: "How do I know the software will hold up?",
@@ -14,7 +14,7 @@ export const buyerQuestions = [
   {
     question: "What happens if you are unavailable?",
     answer:
-      "You are not locked in. You own the source code, the infrastructure and the docs, and the test suite records how the product is meant to behave. Any competent engineer can pick it up without me.",
+      "You stay in control. You own the source code, the infrastructure and the docs, and the test suite records how the product is meant to behave, so any engineer can pick it up.",
   },
   {
     question: "How long does a build take?",

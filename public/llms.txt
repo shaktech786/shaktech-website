@@ -1,6 +1,6 @@
 # ShakTech Labs
 
-> ShakTech Labs is a founder-led product engineering studio in Atlanta, GA. Shakeel Bhamani, a Staff Software Engineer with 10+ years of experience, builds new products, rescues struggling apps and automates busywork at a fixed scope and price.
+> ShakTech Labs is a founder-led product engineering studio in Atlanta, GA. Shakeel Bhamani, a Staff Software Engineer with 10+ years of experience, builds new products, strengthens existing apps and automates busywork at a fixed scope and price.
 
 One engineer does the work end to end: design, build and running the product in production. Contact: hi@shak-tech.com, or book a call at https://calendly.com/shakeel-bhamani/catch-up.
 

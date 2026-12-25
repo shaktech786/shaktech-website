@@ -7,7 +7,7 @@ export const contentType = "image/png"
 export default function OpengraphImage() {
   return renderOgImage(
     "ShakTech Labs · Portfolio",
-    "12+ products. One engineer. No team.",
+    "12+ products. One engineer. Self-funded.",
     "Prelive · Alaap · Tack · VeryGoodMelon · Arr Suite"
   )
 }

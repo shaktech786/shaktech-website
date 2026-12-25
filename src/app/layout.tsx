@@ -20,7 +20,7 @@ const display = Bricolage_Grotesque({
 
 const title = "ShakTech Labs | Custom Software Development Studio, Atlanta";
 const description =
-  "Shakeel Bhamani, a Staff Software Engineer with 10+ years of experience, builds new products, rescues struggling apps and automates busywork at a fixed price.";
+  "Shakeel Bhamani, a Staff Software Engineer with 10+ years of experience, builds new products, strengthens existing apps and automates busywork at a fixed price.";
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://shak-tech.com'),

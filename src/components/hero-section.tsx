@@ -53,8 +53,8 @@ const HeroSection = () => (
 
         <p className="mt-5 max-w-xl text-lg leading-relaxed text-gray-300 sm:text-xl">
           I&apos;m Shakeel Bhamani, a Staff Software Engineer with 10+ years of building software for
-          Fortune 500 companies, startups and social-impact teams. New products, app rescues and
-          tools that end the busywork, at a fixed scope and price. You talk to the person doing the work.
+          Fortune 500 companies, startups and social-impact teams. New products, existing apps
+          made solid again and tools that automate the busywork, at a fixed scope and price. You talk to the person doing the work.
         </p>
 
         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-5">

@@ -14,7 +14,7 @@ import Footer from "@/components/footer"
 
 export const metadata: Metadata = pageMetadata(
   "Custom Software Development Services",
-  "New products, rescues of struggling apps and internal tools that replace manual work, built end to end by one Staff Software Engineer. Fixed-price builds from $25,000.",
+  "New products, existing apps made solid again and internal tools that automate manual work, built end to end by one Staff Software Engineer. Fixed-price builds from $25,000.",
   "/services"
 )
 
@@ -28,7 +28,7 @@ const capabilities = [
   {
     icon: Smartphone,
     title: "Mobile-first apps",
-    description: "Installable, phone-first apps that feel native, without waiting on an app store.",
+    description: "Installable, phone-first apps that feel native and reach users the day they ship.",
     proof: { name: "Alaap", href: "/portfolio#alaap" },
   },
   {
@@ -82,8 +82,8 @@ const ServicesPage = () => (
         </h1>
         <p className="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto">
           ShakTech Labs takes a problem from first conversation to software in production: scoping,
-          design, code, tests, deployment and running it afterwards. One engineer, one point of
-          contact, no handoffs.
+          design, code, tests, deployment and running it afterwards. One engineer and one point
+          of contact, start to finish.
         </p>
       </div>
     </section>

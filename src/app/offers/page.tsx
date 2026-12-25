@@ -10,7 +10,7 @@ import Footer from "@/components/footer"
 
 export const metadata: Metadata = pageMetadata(
   "Software in Five Levels: Mockup to Enterprise",
-  "Five levels of software build: mockup, proof of concept, MVP, product and enterprise. Start where you are, at a set price and delivery time, with no rewrite.",
+  "Five levels of software build: mockup, proof of concept, MVP, product and enterprise. Start where you are, at a set price and delivery time, and build on it as you grow.",
   "/offers"
 )
 
@@ -18,7 +18,7 @@ const levels = [
   {
     id: "mockup",
     name: "Mockup",
-    problem: "“I need to show people the idea before I pay for a build.”",
+    problem: "“I want to show people the idea first.”",
     price: "$5,000",
     amount: 5000,
     delivery: "Delivered in 24 hours",
@@ -27,14 +27,14 @@ const levels = [
     includes: [
       "Landing page, dashboard and the main screens",
       "Clickable on a live URL, on phone and desktop",
-      "Sample data, so there are no accounts to set up",
+      "Sample data, so it works the moment you open it",
       "The same screens carry into every later level",
     ],
   },
   {
     id: "proof-of-concept",
     name: "Proof of concept",
-    problem: "“I need to know it will actually work.”",
+    problem: "“I want to see it working for real.”",
     price: "$10,000",
     amount: 10000,
     delivery: "Delivered in 24 hours",
@@ -50,7 +50,7 @@ const levels = [
   {
     id: "mvp",
     name: "MVP",
-    problem: "“I need my first paying users.”",
+    problem: "“I’m ready for my first paying users.”",
     price: "$25,000",
     amount: 25000,
     delivery: "Delivered in 4 weeks",
@@ -59,7 +59,7 @@ const levels = [
     includes: [
       "Payments through Stripe",
       "Email, file uploads and scheduled jobs",
-      "Error tracking, so problems reach me before your users report them",
+      "Error tracking, so I hear about an issue first and fix it fast",
       "Automated tests on every change",
     ],
   },
@@ -81,7 +81,7 @@ const levels = [
   {
     id: "enterprise",
     name: "Enterprise",
-    problem: "“Our buyers send a security questionnaire.”",
+    problem: "“We’re ready to sell to large companies.”",
     price: "Let's talk",
     delivery: "Scoped individually",
     description:
@@ -103,7 +103,7 @@ const steps = [
   {
     title: "Confirm the fit",
     description:
-      "A free 30-minute call. If the job is bigger than the level, I say so before you pay anything.",
+      "A free 30-minute call. We confirm the level fits the job before you pay anything.",
   },
   {
     title: "Get it on the date",
@@ -113,7 +113,7 @@ const steps = [
   {
     title: "Move up when you are ready",
     description:
-      "Each level is built on the one before it, so going up a level adds to what you have. Nothing gets rewritten.",
+      "Each level is built on the one before it, so going up a level adds to what you have. Everything you paid for carries forward.",
   },
 ]
 
@@ -243,7 +243,7 @@ const OffersPage = () => (
 
     <section className="py-16 sm:py-20 bg-gray-950">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">Not sure which level fits?</h2>
+        <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">Want help choosing a level?</h2>
         <p className="text-lg text-gray-300 mb-8">
           Send a few lines about the problem, or book a call. I reply within one business day.
         </p>

@@ -7,7 +7,7 @@ const paths = [
     audience: "Investors",
     title: "Back the studio",
     description:
-      "I'm raising a pre-seed round to go full-time. Everything in the portfolio was built with no team and no outside funding.",
+      "I'm raising a pre-seed round to go full-time. Everything in the portfolio was built solo and self-funded.",
     href: "/contact",
     cta: "Start a conversation",
     external: false,
