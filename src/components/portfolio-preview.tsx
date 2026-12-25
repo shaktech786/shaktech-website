@@ -13,7 +13,7 @@ const PortfolioPreview = () => (
       </h2>
       <p className="mt-3 text-lg text-gray-300 max-w-2xl">
         A streaming platform, a searchable archive for a music teacher, a developer tool, twelve games and
-        an open-source package. Different problems, one engineer.
+        an open-source package. Very different products, one engineer.
       </p>
 
       <div className="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

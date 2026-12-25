@@ -27,7 +27,7 @@ export default function Home() {
 
       <section className="py-14 sm:py-20 bg-gray-950">
         <div className="max-w-3xl mx-auto px-6 sm:px-8 lg:px-12 text-center">
-          <h2 className="text-3xl sm:text-4xl font-bold text-white">Have a problem worth solving?</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold text-white">Have something worth building?</h2>
           <p className="mt-4 text-lg text-gray-300">
             Tell me about it on a call. Afterwards I send a written scope with a fixed price and a timeline.
           </p>

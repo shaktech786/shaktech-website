@@ -213,7 +213,7 @@ const ContactPage = () => {
             Get in touch
           </h1>
           <p className="text-lg sm:text-xl text-gray-300">
-            Have a problem to solve, an app to improve, or an interest in investing?
+            Have something to build, an app to improve, or an interest in investing?
             Write a few lines, email{' '}
             <a href="mailto:hi@shak-tech.com" className="text-indigo-400 underline hover:text-indigo-300">hi@shak-tech.com</a>,
             or book a call. I reply within one business day.

@@ -77,11 +77,11 @@ const ServicesPage = () => (
     <section className="pt-12 pb-10 sm:pt-20 sm:pb-14 bg-gradient-to-br from-gray-900 via-gray-950 to-black">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-white mb-5">
-          Tell me the problem.
+          Tell me what you need.
           <span className="block text-indigo-400">I&apos;ll handle the rest.</span>
         </h1>
         <p className="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto">
-          ShakTech Labs takes a problem from first conversation to software in production: scoping,
+          ShakTech Labs takes a project from first conversation to software in production: scoping,
           design, code, tests, deployment and running it afterwards. One engineer and one point
           of contact, start to finish.
         </p>

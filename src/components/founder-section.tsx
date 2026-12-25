@@ -27,7 +27,7 @@ const FounderSection = () => (
           Who you&apos;ll work with
         </h2>
         <p className="mt-3 text-lg text-gray-300 leading-relaxed">
-          Shakeel Bhamani, based in Atlanta. Ten-plus years of solving problems with software for
+          Shakeel Bhamani, based in Atlanta. Ten-plus years of building software for
           a Fortune 500 retailer, Allstate, startups and social-impact platforms, from consulting at
           Thoughtworks to Staff Software Engineer. You work directly with me, start to finish.
         </p>

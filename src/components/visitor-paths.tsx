@@ -14,7 +14,7 @@ const paths = [
   },
   {
     audience: "Founders and companies",
-    title: "Get a problem solved",
+    title: "Get your software built",
     description:
       "Fixed-price product builds from $25,000, monthly retainers from $15,000, and equity hybrids for the right product.",
     href: "/services",

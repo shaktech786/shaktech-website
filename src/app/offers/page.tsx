@@ -245,7 +245,7 @@ const OffersPage = () => (
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">Want help choosing a level?</h2>
         <p className="text-lg text-gray-300 mb-8">
-          Send a few lines about the problem, or book a call. I reply within one business day.
+          Send a few lines about your idea, or book a call. I reply within one business day.
         </p>
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4">
           <Button variant="cta" size="xl" className="group" asChild>

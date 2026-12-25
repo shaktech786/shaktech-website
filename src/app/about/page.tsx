@@ -417,7 +417,7 @@ const AboutPage = () => {
             Want to talk?
           </h2>
           <p className="text-xl text-white/90 mb-12 max-w-3xl mx-auto leading-relaxed">
-            Investors, anyone with a problem worth solving, and engineers curious about the work are all welcome.
+            Investors, anyone with something to build, and engineers curious about the work are all welcome.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
