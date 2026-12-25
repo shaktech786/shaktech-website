@@ -52,11 +52,11 @@ export const leadProjects: Project[] = [
   {
     id: "tack",
     name: "Tack",
-    tagline: "Project tracker that runs from the terminal",
+    tagline: "Issue tracker built for AI coding agents",
     category: "Developer tool",
     description:
-      "An epic and story tracker for teams that would rather automate their workflow than click through it. It ships as a web app and a command-line tool, so work can be picked up, claimed, linked to its pull request and closed without leaving the terminal. I run my own studio on it.",
-    facts: ["Web app + command-line tool", "Imports from Linear, Jira and GitHub", "Built in under four weeks"],
+      "A work tracker like Jira, designed for AI coding agents first and people second. Every story carries its goal, its acceptance criteria and pointers into the code, so an agent can ask for the next ready piece of work, claim it so other agents stay clear, and record what it finished. The state of the work lives in Tack rather than in a chat, so the next session starts where the last one stopped. A web board and a command-line tool cover the people on the team. I run my own studio on it.",
+    facts: ["Built for AI agents first", "Imports from Linear, Jira and GitHub", "Built in under four weeks"],
     techStack: ["Next.js", "TypeScript", "pnpm + Turborepo", "Drizzle ORM", "MCP"],
     visual: { type: "image", src: "/portfolio-screenshots/tack-board.webp" },
     access: "Private, in daily use",

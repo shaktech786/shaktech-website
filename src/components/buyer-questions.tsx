@@ -19,7 +19,7 @@ export const buyerQuestions = [
   {
     question: "How long does a build take?",
     answer:
-      "It depends on scope, and the timeline is in the written scope before you commit to anything. As a reference point, Tack, a project tracker with a web app and a command-line tool, was built in under four weeks.",
+      "It depends on scope, and the timeline is in the written scope before you commit to anything. As a reference point, Tack, an issue tracker for AI coding agents with a web app and a command-line tool, was built in under four weeks.",
   },
   {
     question: "Can I check your claims?",

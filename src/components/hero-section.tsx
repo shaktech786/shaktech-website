@@ -24,7 +24,7 @@ const windows = [
     id: "tack",
     title: "Tack",
     src: "/portfolio-screenshots/tack-board.webp",
-    alt: "Tack, a project tracker that runs from the terminal",
+    alt: "Tack, an issue tracker built for AI coding agents",
     position: "top-[34%] left-0 w-[64%]",
     delay: "120ms",
   },

@@ -19,7 +19,7 @@ One engineer does the work end to end: design, build and running the product in 
 
 - [Prelive](https://prelive.ai): Streaming SaaS for Twitch, YouTube and Kick creators
 - [Alaap](https://shak-tech.com/portfolio#alaap): Searchable voice-note library for a music teacher (private client app)
-- [Tack](https://shak-tech.com/portfolio#tack): Project tracker that runs from the terminal
+- [Tack](https://shak-tech.com/portfolio#tack): Issue tracker built for AI coding agents
 - [VeryGoodMelon](https://verygoodmelon.fun): Twelve web games built to calm you down
 - [Arr Suite MCP Server](https://github.com/shaktech786/arr-suite-mcp-server): Open-source home media integration, on PyPI
 
