@@ -253,11 +253,13 @@ const ContactPage = () => {
                           value={formData.name}
                           onChange={handleInputChange}
                           onBlur={handleBlur}
+                          aria-invalid={Boolean(errors.name && touched.name)}
+                          aria-describedby={errors.name && touched.name ? 'name-error' : undefined}
                           className={`w-full px-4 py-3 bg-gray-800 border ${errors.name ? 'border-red-500' : 'border-gray-600'} rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-colors`}
                           placeholder="Your full name"
                         />
                         {errors.name && touched.name && (
-                          <p className="mt-1 text-sm text-red-400">{errors.name}</p>
+                          <p id="name-error" className="mt-1 text-sm text-red-400">{errors.name}</p>
                         )}
                       </div>
 
@@ -273,9 +275,15 @@ const ContactPage = () => {
                           required
                           value={formData.email}
                           onChange={handleInputChange}
-                          className="w-full px-4 py-3 bg-gray-800 border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
+                          onBlur={handleBlur}
+                          aria-invalid={Boolean(errors.email && touched.email)}
+                          aria-describedby={errors.email && touched.email ? 'email-error' : undefined}
+                          className={`w-full px-4 py-3 bg-gray-800 border ${errors.email ? 'border-red-500' : 'border-gray-600'} rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent`}
                           placeholder="your@email.com"
                         />
+                        {errors.email && touched.email && (
+                          <p id="email-error" className="mt-1 text-sm text-red-400">{errors.email}</p>
+                        )}
                       </div>
                     </div>
 
@@ -371,9 +379,15 @@ const ContactPage = () => {
                         required
                         value={formData.message}
                         onChange={handleInputChange}
-                        className="w-full px-4 py-3 bg-gray-800 border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent resize-vertical"
+                        onBlur={handleBlur}
+                        aria-invalid={Boolean(errors.message && touched.message)}
+                        aria-describedby={errors.message && touched.message ? 'message-error' : undefined}
+                        className={`w-full px-4 py-3 bg-gray-800 border ${errors.message ? 'border-red-500' : 'border-gray-600'} rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent resize-y`}
                         placeholder="What problem are you trying to solve, or what would you like to talk about?"
                       />
+                      {errors.message && touched.message && (
+                        <p id="message-error" className="mt-1 text-sm text-red-400">{errors.message}</p>
+                      )}
                     </div>
 
                     <Button
