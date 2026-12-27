@@ -8,7 +8,7 @@ export const engagements = [
     id: "product-build",
     title: "Product build",
     price: "From $25,000",
-    terms: "Fixed scope, fixed price",
+    terms: "Fixed scope, fixed price, paid in stages",
     description:
       "A complete product, from first sketch to production. Scope, price and timeline are agreed in writing before work starts.",
     includes: [

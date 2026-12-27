@@ -11,8 +11,8 @@ import Footer from "@/components/footer"
 import StructuredData, { pageGraph } from "@/components/structured-data"
 
 export const metadata: Metadata = pageMetadata(
-  "Pricing: Fixed-Price Software Builds from $25,000",
-  "Three ways to work with ShakTech Labs: a fixed-price product build from $25,000, a monthly studio retainer from $15,000, or an equity and go-to-market partnership.",
+  "Pricing: Small Jobs at $1,500, Full Builds from $25,000",
+  "Start with a $1,500 small job, a fixed-price product build from $25,000 paid in stages, or a monthly studio retainer from $15,000.",
   "/pricing"
 )
 
@@ -20,7 +20,12 @@ const faqs = [
   {
     question: "Why \"from\" and not a fixed menu?",
     answer:
-      "Every build is scoped individually. The anchors tell you whether we are in the same range before either of us spends time on a call. You get a written fixed price before any work starts.",
+      "Small jobs and the first three levels have set prices. Anything larger is scoped individually, and the anchors tell you whether we are in the same range before either of us spends time on a call. You get a written fixed price before any work starts.",
+  },
+  {
+    question: "I'm paying out of my own pocket. Can we work together?",
+    answer:
+      "Yes. A small job is $1,500 and covers up to six hours on one fix, one automation or a written build plan. Bigger builds are paid in stages: you pay for each stage before it starts, and you can stop after any of them and keep what you have paid for.",
   },
   {
     question: "How can one person deliver a whole product?",
@@ -80,7 +85,14 @@ const PricingPage = () => (
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <Engagements />
         <p className="mt-8 text-center text-gray-300">
-          Want to start smaller?{" "}
+          Paying out of your own pocket? Start with a{" "}
+          <Link href="/offers#small-job" className="text-indigo-400 underline hover:text-indigo-300">
+            small job
+          </Link>{" "}
+          for $1,500.
+        </p>
+        <p className="mt-3 text-center text-gray-300">
+          Want to build in steps?{" "}
           <Link href="/offers" className="text-indigo-400 underline hover:text-indigo-300">
             See the five levels
           </Link>

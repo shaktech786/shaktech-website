@@ -10,9 +10,30 @@ import Footer from "@/components/footer"
 
 export const metadata: Metadata = pageMetadata(
   "Software in Five Levels: Mockup to Enterprise",
-  "Five levels of software build: mockup, proof of concept, MVP, product and enterprise. Start where you are, at a set price and delivery time, and build on it as you grow.",
+  "Five levels of software build: mockup, proof of concept, MVP, product and enterprise. Start where you are, at a set price and delivery time, and pay in stages as you grow. Small jobs are $1,500.",
   "/offers"
 )
+
+const smallJob = {
+  id: "small-job",
+  name: "Small job",
+  price: "$1,500",
+  amount: 1500,
+  description:
+    "For founders and small businesses paying out of their own pocket. Up to six hours of work on one thing that moves you forward, delivered within five business days of kickoff.",
+  options: [
+    "A fix or small addition in an app you already have",
+    "One manual task automated, or two tools connected",
+    "A written build plan: what to build first, how, and what it will cost",
+  ],
+}
+
+const stages = [
+  { name: "Mockup", price: "$5,000", result: "A clickable app to show people" },
+  { name: "Proof of concept", price: "$5,000", result: "The same screens, working for real" },
+  { name: "MVP, first half", price: "$7,500", result: "Working software to try as it grows" },
+  { name: "MVP, second half", price: "$7,500", result: "A product you can charge for" },
+]
 
 const levels = [
   {
@@ -113,14 +134,14 @@ const steps = [
   {
     title: "Move up when you are ready",
     description:
-      "Each level is built on the one before it, so going up a level adds to what you have. Everything you paid for carries forward.",
+      "Each level is built on the one before it, so going up a level adds to what you have. Move up within six months and you pay only the difference in price.",
   },
 ]
 
 const structuredData = pageGraph(
   "Five levels",
   "/offers",
-  levels.map((level) => ({
+  [smallJob, ...levels].map((level) => ({
     "@type": "Service",
     "name": level.name,
     "description": level.description,
@@ -148,6 +169,47 @@ const OffersPage = () => (
           hours to software a Fortune 500 buyer can approve. Buy the level you need now and move
           up later.
         </p>
+      </div>
+    </section>
+
+    <section className="pt-12 sm:pt-16 bg-gray-900" aria-labelledby="small-job-heading">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          id={smallJob.id}
+          className="scroll-mt-24 grid gap-8 rounded-xl border border-indigo-600 bg-indigo-950/40 p-6 sm:p-8 lg:grid-cols-2"
+        >
+          <div>
+            <p className="text-sm font-medium text-indigo-300">Starting small?</p>
+            <h2 id="small-job-heading" className="mt-1 text-2xl sm:text-3xl font-bold text-white">
+              {smallJob.name}
+            </h2>
+            <p className="mt-4 text-3xl font-bold text-indigo-400">{smallJob.price}</p>
+            <p className="mt-1 text-sm text-gray-300">One payment before kickoff</p>
+            <p className="mt-4 text-gray-200 leading-relaxed">{smallJob.description}</p>
+          </div>
+          <div className="flex flex-col">
+            <p className="font-medium text-white">Pick one:</p>
+            <ul className="mt-4 space-y-3">
+              {smallJob.options.map((option) => (
+                <li key={option} className="flex items-start gap-2 text-gray-200">
+                  <CheckCircle className="w-4 h-4 text-indigo-400 mt-1 flex-shrink-0" aria-hidden="true" />
+                  <span>{option}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-6 mb-6 text-sm text-gray-300 leading-relaxed">
+              We agree in writing what finished looks like before you pay. If the job turns out to
+              be bigger than six hours, I stop there and hand over the work so far with written
+              findings, at no extra charge. I take one small job at a time.
+            </p>
+            <Button variant="outline" size="lg" className="mt-auto w-full group" asChild>
+              <Link href="/contact">
+                Ask about a small job
+                <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
+              </Link>
+            </Button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -189,8 +251,10 @@ const OffersPage = () => (
           <div className="flex flex-col rounded-xl border border-gray-800 bg-gray-950 p-6 sm:p-8">
             <h3 className="text-xl font-bold text-white">Already have an app?</h3>
             <p className="mt-4 text-gray-300 leading-relaxed">
-              Fixing or taking over existing software, or an engineer on your team month to
-              month, is scoped individually. Retainers start at $15,000 a month.
+              A small fix fits a{" "}
+              <a href="#small-job" className="text-indigo-400 underline hover:text-indigo-300">$1,500 small job</a>.
+              Taking over existing software, or an engineer on your team month to month, is
+              scoped individually. Retainers start at $15,000 a month.
             </p>
             <Link
               href="/pricing"
@@ -201,6 +265,30 @@ const OffersPage = () => (
             </Link>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section id="stages" className="scroll-mt-24 pt-12 sm:pt-16 bg-gray-950" aria-labelledby="stages-heading">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 id="stages-heading" className="text-3xl font-bold text-white">Pay for an MVP in four stages</h2>
+        <p className="mt-4 max-w-3xl text-gray-300 leading-relaxed">
+          The price stays $25,000. You pay for each stage before it starts, and the next one
+          starts when you are ready. You can stop after any stage and keep everything you have
+          paid for.
+        </p>
+        <ol className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {stages.map((stage) => (
+            <li key={stage.name} className="rounded-xl border border-gray-800 bg-gray-900 p-6">
+              <h3 className="text-lg font-semibold text-white">{stage.name}</h3>
+              <p data-stage-price className="mt-2 text-2xl font-bold text-indigo-400">{stage.price}</p>
+              <p className="mt-2 text-gray-300 leading-relaxed">{stage.result}</p>
+            </li>
+          ))}
+        </ol>
+        <p className="mt-6 text-sm text-gray-400">
+          Delivery times pause between stages. Larger products are paid in stages too, set out in
+          the written scope.
+        </p>
       </div>
     </section>
 
@@ -228,7 +316,7 @@ const OffersPage = () => (
           </h2>
           <p className="mt-4 text-gray-200 leading-relaxed">
             If someone you introduce signs with ShakTech Labs, you are paid 10% of the fee for
-            their first project, once their payment clears. An email introduction is all it takes.
+            their first project, as each of their payments clears. An email introduction is all it takes.
           </p>
           <a
             href="mailto:hi@shak-tech.com?subject=Introduction"

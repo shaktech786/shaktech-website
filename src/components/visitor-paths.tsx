@@ -16,7 +16,7 @@ const paths = [
     audience: "Founders and companies",
     title: "Get your software built",
     description:
-      "Fixed-price product builds from $25,000, monthly retainers from $15,000, and equity hybrids for the right product.",
+      "Small jobs at $1,500, fixed-price product builds from $25,000 paid in stages, and monthly retainers from $15,000.",
     href: "/services",
     cta: "See how it works",
     external: false,
