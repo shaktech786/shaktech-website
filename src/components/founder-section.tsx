@@ -27,9 +27,10 @@ const FounderSection = () => (
           Who you&apos;ll work with
         </h2>
         <p className="mt-3 text-lg text-gray-300 leading-relaxed">
-          Shakeel Bhamani, based in Atlanta. Ten-plus years of building software for
-          a Fortune 500 retailer, Allstate, startups and social-impact platforms, from consulting at
-          Thoughtworks to Staff Software Engineer. You work directly with me, start to finish.
+          Shakeel Bhamani, based in Atlanta. Over ten-plus years I have built software at Grainger,
+          Arity (an Allstate company) and Thoughtworks, where my clients included a major airline, a
+          major health retailer and a prison oversight committee. On a ShakTech Labs project you work
+          directly with me, start to finish.
         </p>
         <ul className="mt-5 flex flex-wrap gap-2">
           {credentials.map((credential) => (
