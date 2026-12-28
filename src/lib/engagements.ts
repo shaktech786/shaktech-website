@@ -3,6 +3,7 @@ export interface Engagement {
   name: string
   role: string
   summary: string
+  githubUrl?: string
 }
 
 export interface FeaturedEngagement extends Engagement {
@@ -82,7 +83,8 @@ export const engagements: Engagement[] = [
     name: "Prison oversight platform",
     role: "Tech lead · Thoughtworks",
     summary:
-      "An open-source app that helps a prison oversight committee manage complaints from people in custody. Coached the developers building it in React, Node and PostgreSQL, and guided the committee toward solutions that fit a minimal budget.",
+      "Complaint Manager, an open-source app that helps a prison oversight committee manage complaints from people in custody. Coached the developers building it in React, Node and PostgreSQL, and guided the committee toward solutions that fit a minimal budget. 94 of the commits in the public repository are mine.",
+    githubUrl: "https://github.com/PublicDataWorks/complaint-manager",
   },
   {
     id: "airline",
