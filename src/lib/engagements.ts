@@ -14,12 +14,12 @@ export interface FeaturedEngagement extends Engagement {
 
 export const featuredEngagement: FeaturedEngagement = {
   id: "supplier-platform",
-  name: "Enterprise supplier content platform",
+  name: "Grainger",
   role: "Tech lead · 2025 to present",
   summary:
     "Technical direction for the applications, APIs and event-driven services behind supplier product data. Took an AI-powered data tool from written spec to production in three months and built the team's AI engineering practice.",
   intro:
-    "I set technical direction for the team that builds the applications, APIs and event-driven services behind supplier product data, and I stay hands-on in the code. Since 2025 I have also led the team's move to AI-assisted engineering, with guardrails that keep people in control.",
+    "At Grainger I set technical direction for the team that builds the applications, APIs and event-driven services behind supplier product data, and I stay hands-on in the code. Since 2025 I have also led the team's move to AI-assisted engineering, with guardrails that keep people in control.",
   facts: [
     "Spec to production in 3 months",
     "19 architecture decision records",
@@ -46,6 +46,16 @@ export const featuredEngagement: FeaturedEngagement = {
       title: "Reliability and releases",
       description:
         "Resolved intermittent service errors by tuning connection timeouts, autoscaling and graceful shutdown. Set logging and tracing standards so one user action can be followed from the interface to background processing. Introduced automated release workflows, semantic versioning and trunk-based delivery with release toggles.",
+    },
+    {
+      title: "Architecture decisions on record",
+      description:
+        "Introduced the team's practice of recording architecture decisions and wrote 19 of them, covering event-driven processing, shared caching, change-data-capture pipelines, release strategy and cross-service observability.",
+    },
+    {
+      title: "Speaking and writing",
+      description:
+        "Spoke at Grainger's GTG conference in August 2026 on using AI with everyday engineering tools to understand delivery health. Wrote internal guides on spec-driven development, pairing with AI and leading engineering teams in the AI era.",
     },
   ],
   techStack: ["TypeScript", "NestJS", "React", "Next.js", "PostgreSQL", "Redis", "Kafka", "AWS", "Terraform", "Kubernetes"],
