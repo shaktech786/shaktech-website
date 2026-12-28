@@ -8,7 +8,7 @@ import ProjectVisual from "@/components/project-visual"
 import ProjectLinks from "@/components/project-links"
 import TrackRecord from "@/components/track-record"
 import { leadProjects, moreProjects, studioStats } from "@/lib/projects"
-import { engagements } from "@/lib/engagements"
+import { engagements, featuredEngagement } from "@/lib/engagements"
 import StructuredData, { pageGraph, personRef } from "@/components/structured-data"
 import { bookingUrl, siteUrl } from "@/lib/site"
 
@@ -157,7 +157,32 @@ const PortfolioPage = () => (
           A decade of building software inside other companies. The code belongs to them, so this is the
           work described: who it was for, my role and what came of it.
         </p>
-        <TrackRecord engagements={engagements} />
+        <article className="mb-6 rounded-xl border border-gray-800 bg-gray-950 p-6 sm:p-8">
+          <p className="text-sm font-medium text-indigo-400">{featuredEngagement.role}</p>
+          <h3 className="mt-1 text-2xl sm:text-3xl font-bold text-white">{featuredEngagement.name}</h3>
+          <p className="mt-4 text-gray-300 leading-relaxed max-w-3xl">{featuredEngagement.intro}</p>
+
+          <ul className="mt-5 flex flex-wrap gap-2">
+            {featuredEngagement.facts.map((fact) => (
+              <li key={fact} className="rounded-full border border-indigo-700 bg-indigo-900/40 px-3 py-1 text-sm font-medium text-indigo-200">
+                {fact}
+              </li>
+            ))}
+          </ul>
+
+          <ul className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-8">
+            {featuredEngagement.highlights.map((highlight) => (
+              <li key={highlight.title}>
+                <h4 className="text-lg font-semibold text-white">{highlight.title}</h4>
+                <p className="mt-2 text-gray-300 leading-relaxed">{highlight.description}</p>
+              </li>
+            ))}
+          </ul>
+
+          <p className="mt-8 text-sm text-gray-400">{featuredEngagement.techStack.join(" · ")}</p>
+        </article>
+
+        <TrackRecord engagements={engagements.slice(1)} />
       </div>
     </section>
 
