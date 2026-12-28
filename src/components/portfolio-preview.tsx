@@ -3,7 +3,9 @@ import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import ProjectVisual from "@/components/project-visual"
+import TrackRecord from "@/components/track-record"
 import { leadProjects } from "@/lib/projects"
+import { engagements } from "@/lib/engagements"
 
 const PortfolioPreview = () => (
   <section className="py-14 sm:py-20 bg-gray-900" aria-labelledby="work-heading">
@@ -40,6 +42,24 @@ const PortfolioPreview = () => (
             </Link>
           </Button>
         </div>
+      </div>
+
+      <div className="mt-14 border-t border-gray-800 pt-10">
+        <h3 className="text-2xl sm:text-3xl font-bold text-white">And a decade of client work behind it</h3>
+        <p className="mt-3 text-lg text-gray-300 max-w-2xl">
+          The products above are mine to show. This is the enterprise and client work that taught me how
+          to build them.
+        </p>
+        <div className="mt-8">
+          <TrackRecord engagements={engagements.slice(0, 3)} />
+        </div>
+        <Link
+          href="/portfolio#client-work"
+          className="mt-6 inline-flex items-center py-2 font-medium text-indigo-400 hover:text-indigo-300"
+        >
+          All client work
+          <ArrowRight className="w-4 h-4 ml-2" aria-hidden="true" />
+        </Link>
       </div>
     </div>
   </section>

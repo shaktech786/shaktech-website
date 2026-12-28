@@ -6,7 +6,9 @@ import { Button } from "@/components/ui/button"
 import Footer from "@/components/footer"
 import ProjectVisual from "@/components/project-visual"
 import ProjectLinks from "@/components/project-links"
+import TrackRecord from "@/components/track-record"
 import { leadProjects, moreProjects, studioStats } from "@/lib/projects"
+import { engagements } from "@/lib/engagements"
 import StructuredData, { pageGraph, personRef } from "@/components/structured-data"
 import { bookingUrl, siteUrl } from "@/lib/site"
 
@@ -148,7 +150,18 @@ const PortfolioPage = () => (
       </div>
     </section>
 
-    <section className="py-14 sm:py-20 bg-gray-900">
+    <section id="client-work" className="scroll-mt-24 py-12 sm:py-16 bg-gray-900" aria-labelledby="client-work-heading">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 id="client-work-heading" className="text-3xl font-bold text-white">Client and enterprise work</h2>
+        <p className="mt-2 mb-8 text-gray-300 max-w-2xl">
+          A decade of building software inside other companies. The code belongs to them, so this is the
+          work described: who it was for, my role and what came of it.
+        </p>
+        <TrackRecord engagements={engagements} />
+      </div>
+    </section>
+
+    <section className="py-14 sm:py-20 bg-gray-950">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
           Investing, or have something to build?
