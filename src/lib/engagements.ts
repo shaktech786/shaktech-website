@@ -11,7 +11,7 @@ export const engagements: Engagement[] = [
     name: "Enterprise supplier content platform",
     role: "Tech lead · 2025 to present",
     summary:
-      "Joined as a Thoughtworks consultant and was hired by the client a year later as Staff Software Engineer. Led the team's engineering productivity program, including a spec-driven development playbook adopted company-wide.",
+      "Led the team's engineering productivity program, including a spec-driven development playbook adopted company-wide.",
   },
   {
     id: "health-retailer",
