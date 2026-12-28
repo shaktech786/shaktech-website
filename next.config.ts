@@ -15,13 +15,15 @@ const nextConfig: NextConfig = {
 
   async redirects() {
     return [
-      // One host only, so Google stops indexing www as a duplicate site.
-      {
+      // One host only, so Google stops indexing the others as duplicate sites.
+      // shak-tech.com was the address until 2026-12-28; its links and search
+      // results must keep landing on the same path.
+      ...['www.shaktechlabs.com', 'shak-tech.com', 'www.shak-tech.com'].map((host) => ({
         source: '/:path*',
-        has: [{ type: 'host', value: 'www.shak-tech.com' }],
-        destination: 'https://shak-tech.com/:path*',
+        has: [{ type: 'host' as const, value: host }],
+        destination: 'https://shaktechlabs.com/:path*',
         permanent: true,
-      },
+      })),
       // The blog and resources pages are gone for good. Permanent, so Google
       // drops the old URLs from results and credits the portfolio instead.
       { source: '/blog', destination: '/portfolio', permanent: true },

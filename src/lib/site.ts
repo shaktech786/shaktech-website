@@ -1,3 +1,3 @@
-export const siteUrl = "https://shak-tech.com"
+export const siteUrl = "https://shaktechlabs.com"
 
 export const bookingUrl = "https://calendly.com/shakeel-bhamani/catch-up"

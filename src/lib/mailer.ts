@@ -49,7 +49,7 @@ export async function sendContactEmail(data: ContactSubmission): Promise<void> {
   ].join('\n')
 
   const html = `
-    <h2 style="margin:0 0 16px">New inquiry from shak-tech.com</h2>
+    <h2 style="margin:0 0 16px">New inquiry from shaktechlabs.com</h2>
     <table cellpadding="4" style="border-collapse:collapse">
       ${present
         .map(

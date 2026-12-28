@@ -1,6 +1,6 @@
 # ShakTech Labs Website
 
-The website for ShakTech Labs, a one-person software studio. Built with Next.js 16, TypeScript and Tailwind CSS, deployed on Vercel at https://shak-tech.com.
+The website for ShakTech Labs, a one-person software studio. Built with Next.js 16, TypeScript and Tailwind CSS, deployed on Vercel at https://shaktechlabs.com.
 
 ## Getting Started
 

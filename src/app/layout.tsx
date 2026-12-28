@@ -5,6 +5,7 @@ import Navigation from "@/components/navigation";
 import StructuredData, { siteGraph } from "@/components/structured-data";
 import ClientWidgets from "@/components/client-widgets";
 import ErrorBoundary from "@/components/error-boundary";
+import { siteUrl } from "@/lib/site";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -23,7 +24,7 @@ const description =
   "Shakeel Bhamani, a Staff Software Engineer with 10+ years of experience, builds new products, strengthens existing apps and automates busywork at a fixed price.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://shak-tech.com'),
+  metadataBase: new URL(siteUrl),
   title: {
     default: title,
     template: "%s | ShakTech Labs",
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     title,
     description,
-    url: "https://shak-tech.com",
+    url: siteUrl,
     siteName: "ShakTech Labs",
     locale: "en_US",
     type: "website",

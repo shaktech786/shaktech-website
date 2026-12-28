@@ -26,7 +26,7 @@ export function renderOgImage(eyebrow: string, headline: string, footer: string)
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 28, color: "#d1d5db" }}>
           <span>{footer}</span>
-          <span style={{ color: "#818cf8" }}>shak-tech.com</span>
+          <span style={{ color: "#818cf8" }}>shaktechlabs.com</span>
         </div>
       </div>
     ),

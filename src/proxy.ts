@@ -1,8 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 
 const allowedOrigins = [
-  'https://shak-tech.com',
-  'https://www.shak-tech.com',
+  'https://shaktechlabs.com',
   ...(process.env.NODE_ENV === 'development' ? ['http://localhost:3000'] : []),
 ]
 

@@ -12,7 +12,7 @@ const __dirname = path.dirname(__filename);
 const portfolioProjects = [
   {
     name: 'shaktech-website',
-    url: 'https://www.shak-tech.com',
+    url: 'https://shaktechlabs.com',
     description: 'AI-First Software Delivery Platform'
   },
   {

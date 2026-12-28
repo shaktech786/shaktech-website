@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `${title} | ShakTech Labs`,
     description,
-    url: "https://shak-tech.com/portfolio",
+    url: `${siteUrl}/portfolio`,
     siteName: "ShakTech Labs",
     type: "website",
   },
