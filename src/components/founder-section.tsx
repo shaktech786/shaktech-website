@@ -29,7 +29,7 @@ const FounderSection = () => (
         <p className="mt-3 text-lg text-gray-300 leading-relaxed">
           Shakeel Bhamani, based in Atlanta. Over ten-plus years I have built software at Grainger,
           Arity (an Allstate company) and Thoughtworks, where my clients included a major airline, a
-          major health retailer and a prison oversight committee. On a ShakTech Labs project you work
+          Fortune 500 health retailer and a prison oversight committee. On a ShakTech Labs project you work
           directly with me, start to finish.
         </p>
         <ul className="mt-5 flex flex-wrap gap-2">
