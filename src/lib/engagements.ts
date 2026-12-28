@@ -67,30 +67,42 @@ export const engagements: Engagement[] = [
     id: "health-retailer",
     name: "Fortune 500 health retailer",
     role: "Tech lead · Thoughtworks",
-    summary: "Led the engineering team on the retailer's digital accelerator.",
+    summary:
+      "Started a digital accelerator program with a new client. Wrote a custom curriculum of software and team practices for the client's agile teams, and managed three Thoughtworks coaches who taught it through workshops and pair programming.",
   },
   {
     id: "internship-program",
     name: "Thoughtworks internship program",
-    role: "Tech lead · 2022",
-    summary: "Led the 2022 DEI internship program. All 11 interns earned full-time offers.",
+    role: "Technical trainer · 2022",
+    summary:
+      "Taught test-driven development, pair programming and trunk-based development to the 2022 DEI internship cohort. All 11 interns earned full-time offers, and the program was commended by the Thoughtworks North America CEO.",
   },
   {
     id: "prison-oversight",
     name: "Prison oversight platform",
     role: "Tech lead · Thoughtworks",
-    summary: "Led the engineering team on a social-impact platform for prison oversight.",
+    summary:
+      "An open-source app that helps a prison oversight committee manage complaints from people in custody. Coached the developers building it in React, Node and PostgreSQL, and guided the committee toward solutions that fit a minimal budget.",
+  },
+  {
+    id: "airline",
+    name: "Major airline carrier",
+    role: "Full-stack developer · Thoughtworks, 2017",
+    summary:
+      "On the client's first vertical-slice team from inception to go-live. Java Spring and React across three codebases owned by separate teams, plus a Node.js simulator of a partner bank's service for the integration.",
   },
   {
     id: "arity",
     name: "Arity, an Allstate company",
-    role: "Senior Software Engineer",
-    summary: "Built Java and React platforms on Kafka and Cassandra.",
+    role: "Senior Software Engineer · 2018 to 2019",
+    summary:
+      "Built full-stack web applications in Java and React, moved the platform toward Cassandra and Kafka, and worked on the pattern library used across Arity's products.",
   },
   {
     id: "groundbreaker",
     name: "Groundbreaker",
-    role: "Lead UI Engineer",
-    summary: "Introduced modern React, GraphQL and feature-flag practices.",
+    role: "Lead UI Engineer · 2020",
+    summary:
+      "A real estate investment management platform on React Hooks and Apollo GraphQL. Introduced React Testing Library for tests and LaunchDarkly for feature toggles.",
   },
 ]
