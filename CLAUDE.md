@@ -1,5 +1,7 @@
 # ShakTech Website - Claude Code Instructions
 
+@AGENTS.md
+
 ## 🖼️ SCREENSHOT & WEB SCRAPING TOOLS - ALWAYS AVAILABLE
 
 ### Screenshot Capture Tool
@@ -52,10 +54,3 @@ npm run scrape:json <url>
 - No additional setup needed
 - Screenshots are automatically optimized for web display
 - Supports retina quality (2x device scale factor)
-
-## Available NPM Scripts
-- `npm run screenshot` - Capture any website
-- `npm run portfolio:screenshots` - Batch capture portfolio items
-- `npm run scrape` - Extract web content (coming soon)
-- `npm run dev` - Start development server
-- `npm run build` - Build for production

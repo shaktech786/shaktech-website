@@ -13,7 +13,10 @@
     "portfolio:screenshots": "node scripts/portfolio-screenshots.js",
     "scrape": "node scripts/web-scraper.js",
     "scrape:json": "node scripts/web-scraper.js $1 json",
-    "scrape:markdown": "node scripts/web-scraper.js $1 markdown"
+    "scrape:markdown": "node scripts/web-scraper.js $1 markdown",
+    "typecheck": "tsc --noEmit",
+    "verify:push": "npm run typecheck && npm run lint",
+    "verify": "npm run verify:push && npm run build"
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.2.3",
