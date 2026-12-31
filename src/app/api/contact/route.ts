@@ -5,6 +5,7 @@ import { isMailerConfigured, sendContactEmail, ContactSubmission } from '@/lib/m
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 const MAX_FIELD_LENGTH = 200
 const MAX_MESSAGE_LENGTH = 5000
+const MIN_FILL_MS = 2000
 
 const trimField = (value: unknown, max: number): string | undefined =>
   typeof value === 'string' && value.trim() ? value.trim().slice(0, max) : undefined
@@ -15,6 +16,15 @@ async function handleContactForm(request: NextRequest) {
     body = await request.json()
   } catch {
     return NextResponse.json({ error: 'Invalid request body' }, { status: 400 })
+  }
+
+  // A tab opened before the form sent elapsedMs has none, and is let through.
+  const tooFast = typeof body.elapsedMs === 'number' && body.elapsedMs < MIN_FILL_MS
+  if (body.hp_leave_blank || tooFast) {
+    return NextResponse.json(
+      { error: 'Your message could not be sent. Please try again or email directly.' },
+      { status: 400 }
+    )
   }
 
   const name = trimField(body.name, MAX_FIELD_LENGTH)

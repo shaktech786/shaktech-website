@@ -1,7 +1,7 @@
 "use client"
 
 import { bookingUrl } from "@/lib/site"
-import React, { useState } from "react"
+import React, { useEffect, useRef, useState } from "react"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import Footer from "@/components/footer"
@@ -47,6 +47,12 @@ const ContactPage = () => {
   const [submitError, setSubmitError] = useState<string | null>(null)
   const [errors, setErrors] = useState<Partial<FormData>>({})
   const [touched, setTouched] = useState<Record<string, boolean>>({})
+  const honeypotRef = useRef<HTMLInputElement>(null)
+  const openedAtRef = useRef(0)
+
+  useEffect(() => {
+    openedAtRef.current = performance.now()
+  }, [])
 
   const validateField = (name: string, value: string) => {
     const newErrors = { ...errors }
@@ -130,7 +136,11 @@ const ContactPage = () => {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({
+          ...formData,
+          hp_leave_blank: honeypotRef.current?.value,
+          elapsedMs: Math.round(performance.now() - openedAtRef.current),
+        }),
       })
 
       const data = await response.json()
@@ -241,6 +251,19 @@ const ContactPage = () => {
                 </CardHeader>
                 <CardContent>
                   <form onSubmit={handleSubmit} className="space-y-6">
+                    {/* Honeypot: only a bot fills this in. */}
+                    <div aria-hidden="true" className="absolute -left-[9999px]">
+                      <input
+                        ref={honeypotRef}
+                        type="text"
+                        name="hp_leave_blank"
+                        tabIndex={-1}
+                        autoComplete="off"
+                        data-1p-ignore
+                        data-lpignore="true"
+                        data-bwignore
+                      />
+                    </div>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                       <div>
                         <label htmlFor="name" className="block text-sm font-medium text-gray-300 mb-2">
